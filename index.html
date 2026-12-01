@@ -52,6 +52,11 @@
         },
         {
           "@type": "Question",
+          "name": "How much food does a 10-lb puppy need?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Using the RER method vets use, with the Dog Food Calculator's own puppy factor: a 10-lb puppy (4.54 kg) has a resting energy requirement of about 218 kcal per day. A puppy four months and older uses the ×2.0 factor, so about 435 kcal per day. With a food containing 350 kcal per cup, that is about 1.24 cups per day, split across three or four small meals. Younger puppies need more per pound — a 5-lb puppy under four months uses the ×3.0 factor and needs about 388 kcal per day, or 1.11 cups. Real needs vary with breed, growth rate and body condition, so check body condition every 2–4 weeks and confirm any feeding plan with your vet." }
+        },
+        {
+          "@type": "Question",
           "name": "How long are dogs pregnant?",
           "acceptedAnswer": { "@type": "Answer", "text": "About 63 days from mating on average. The normal range is roughly 58 to 68 days, so a due date is best treated as the middle of a window rather than an exact day. If a pregnancy runs past 68 days, or you are unsure of the mating date, contact your vet." }
         },
@@ -456,7 +461,7 @@
           <!-- 3. DOG FOOD -->
           <article class="tool" id="dog-food">
             <h3><span class="tool-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" /><path d="M7 2v20" /><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7" /></svg></span>3. Dog Food Calculator</h3>
-            <p class="tagline">Daily calories from the resting energy requirement (RER) method vets use, converted into cups of your dog's actual food.</p>
+            <p class="tagline">Daily calories from the resting energy requirement (RER) method vets use, converted into cups of your dog's actual food. <a href="#guide-puppy-food">Feeding a puppy? Read the puppy feeding guide →</a></p>
             <div class="tool-grid">
               <form id="dog-food-form" novalidate>
                 <div class="field">
@@ -690,6 +695,18 @@
             <p class="cta">Try it with your cat: <a href="#cat-age">Cat Age Calculator →</a></p>
           </article>
 
+          <article class="guide" id="guide-puppy-food">
+            <h3>How much should I feed my puppy? The RER method for puppies</h3>
+            <p>A puppy is not a small adult dog, and its food needs show it. A growing puppy burns far more calories per pound than an adult — that is why the Dog Food Calculator above offers two puppy life-stage factors, ×3.0 for puppies under four months and ×2.0 for puppies four months and older, instead of the ×1.6 a neutered adult uses. The maths is the same RER method vets use: resting energy from body weight, scaled by the life-stage factor, then converted into cups of your puppy's actual food.</p>
+            <div class="worked">
+              <strong>Worked example — a 10-lb puppy, four months and older (the calculator's puppy factor)</strong>
+              10 lb is 4.54 kg. RER = 70 × 4.54<sup>0.75</sup> = <strong>218 kcal/day</strong>. A puppy four months and older uses the factor ×2.0, so MER = 218 × 2.0 = <strong>435 kcal/day</strong>. With a food at 350 kcal per cup: 435 ÷ 350 = <strong>1.24 cups per day</strong> — split across three or four small meals, and not counting treats.
+            </div>
+            <p><strong>A younger, smaller puppy can need almost as much.</strong> Take a 5-lb puppy under four months, which uses the ×3.0 factor: 5 lb is 2.27 kg, RER = 70 × 2.27<sup>0.75</sup> = <strong>129 kcal/day</strong>, and MER = 129 × 3.0 = <strong>388 kcal/day</strong>, or <strong>1.11 cups per day</strong> at 350 kcal per cup. Half the weight, nearly the same food — because growth is expensive in calories. As a cross-check, the calculator's default 20-lb dog with the ×2.0 puppy factor gives 366 × 2.0 = <strong>732 kcal/day</strong>, or <strong>2.09 cups per day</strong>.</p>
+            <p><strong>Then reality-check it.</strong> These formulas estimate a starting point, not a verdict. Individual needs vary — commonly by 20% or more either way — and the right factor changes as your puppy grows: the ×3.0 factor is for puppies under four months, and ×2.0 from four months on. Feed the calculated amount, split it into three or four meals a day for a young puppy (two is usually enough from about six months), and check body condition every 2–4 weeks: you should be able to feel ribs under a slight fat covering, and see a waist from above and the side. If your puppy is gaining too fast, trim the amount by about 10%; if it is losing, add about 10% — and raise any persistent change, slow growth, or worry about your puppy's weight with your vet rather than this page.</p>
+            <p class="cta">Work out your puppy's amount: <a href="#dog-food">Dog Food Calculator →</a> (how big will your puppy grow? <a href="#puppy-weight">Puppy Weight Predictor →</a>)</p>
+          </article>
+
         </section>
 
         <section class="block" id="faq" aria-labelledby="faq-h">
@@ -707,6 +724,10 @@
           <details class="faq-item">
             <summary>How much food does a 10-lb cat need?</summary>
             <p>Using the RER method vets use: a 10-lb cat (4.54 kg) has a resting energy requirement of about 218 kcal per day. A typical neutered adult needs about 1.4 times that, roughly 305 kcal per day. With a food containing 350 kcal per cup, that is about 0.87 cups per day. Real needs vary with activity and body condition, so adjust in small steps and check body condition every 2–4 weeks. <a href="#guide-cat-food">Read the cat feeding guide</a>.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How much food does a 10-lb puppy need?</summary>
+            <p>Using the RER method vets use, with the Dog Food Calculator's own puppy factor: a 10-lb puppy (4.54 kg) has a resting energy requirement of about 218 kcal per day. A puppy four months and older uses the ×2.0 factor, so about 435 kcal per day. With a food containing 350 kcal per cup, that is about 1.24 cups per day, split across three or four small meals. Younger puppies need more per pound — a 5-lb puppy under four months uses the ×3.0 factor and needs about 388 kcal per day, or 1.11 cups. Real needs vary with breed, growth rate and body condition, so check body condition every 2–4 weeks and confirm any feeding plan with your vet.</p>
           </details>
           <details class="faq-item">
             <summary>How long are dogs pregnant?</summary>
